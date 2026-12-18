@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.vscode/
+.idea/
+outputs/
+weights/
+*.pt
+*.pth
+*.npz
+data/
